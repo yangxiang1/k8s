@@ -271,5 +271,3 @@ kubectl apply -f resourcequota-prod.yaml -n prod
 
 
 
-
-> （注：文档部分内容可能由 AI 生成）
